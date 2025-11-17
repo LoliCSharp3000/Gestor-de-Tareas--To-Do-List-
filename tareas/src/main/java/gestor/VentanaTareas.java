@@ -23,6 +23,7 @@ public class VentanaTareas extends JFrame {
         listModel = new DefaultListModel<>();
         list = new JList<>(listModel);
         list.setBounds(50, 50, 400, 350);
+        list.setCellRenderer(new TareaRenderer());
         add(list);
 
         textField = new JTextField();
